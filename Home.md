@@ -1,1 +1,1 @@
-Welcome to the wikiracing-dev-pyun wiki!
+Welcome to the Wiki_Racing-dev-pyun wiki!
