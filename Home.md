@@ -2,6 +2,9 @@
 
 해당 Wiki는 어떻게 이번 개인프로젝트 주제인 `WikiRacing`을 구현할 것인지 그 방식을 담은 위키입니다.
 
+- 디자인 Task 구분
+[Given-When-Then](https://github.com/boostcampwm-snu-2025/Wiki_Racing-dev-pyun/wiki/Given%E2%80%90When%E2%80%90Then-%EA%B5%AC%EB%B6%84%ED%95%9C-Task)
+
 ## 위키레이싱이란?
 <img width="560" height="360" alt="image" src="https://github.com/user-attachments/assets/dab80f53-ca74-4b4c-bd04-c24ecbb58b78" />
 
